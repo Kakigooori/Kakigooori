@@ -7,15 +7,8 @@
     <img height="20" src="https://img.shields.io/github/followers/Kakigoori-jp?label=follow&logo=github&style=flat" />
   </a>
 </p>
-Frontend-focused developer based in Japan 🇯🇵  
-I enjoy building **modern, fast, and scalable web applications**.
 
-- ⚡ Mainly working with **Next.js / React / TypeScript**
-- 🎨 Love clean UI with **Tailwind CSS & MUI**
-- 🔥 Interested in **SaaS, performance optimization, and DX**
-- 🚀 Always learning and improving step by step
 
----
 
 ## 👾 Discord Activity
 <a href="https://discord.com/users/1122788418527703102">
